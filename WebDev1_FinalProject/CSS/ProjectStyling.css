@@ -1,0 +1,91 @@
+/* CSS Document */
+* {
+padding: 0px;
+margin: 0px;
+}
+body {
+background-color: #f4f0ed;
+}
+
+
+.NavBar {
+position: sticky;
+top: 0;
+left: 0;
+width: 100%;
+overflow: hidden;
+list-style-type: none;
+height: 10dvh;
+background-color: #5090bf;
+}
+
+.Left {
+float: left;
+}
+.Right {
+float: right;
+}
+ul.NavBar li a {
+display: block;
+text-align: center;
+text-decoration: none;
+color: white;
+padding: 30px 30px 30px 30px;
+}
+
+
+.CoreSegment {
+margin-left: 10dvw;
+margin-right: 10dvw;
+}
+.PromoSegment {
+overflow: hidden;
+height: 90dvh;
+width: 100%;
+padding-top: 10%;
+padding-left: 10%;
+/* Background image source: */
+background-image: url("../HTML/HeroSection.jpg");
+color: #FFFFFF;
+}
+.PromoFontBig {
+font-size:
+}
+.PromoFontSmall {
+
+}
+.ProductCard{
+width: 30%;
+margin-left: 1.25%;
+margin-right: 1.25%;
+float: left;
+background-color: #e3ddd5;
+}
+.ProductCard img {
+width: 80%;
+margin-left: 10%;
+margin-right: 10%;
+}
+.ProductDesc {
+margin-left: 5%;
+margin-right: 5%;
+margin-bottom: 2.5%;
+}
+.Clearout {
+clear: both;
+}
+.SectionTitle {
+margin-top: 3dvh;
+margin-bottom: 2dvh;
+}
+main {
+margin-bottom: 2%;
+}
+footer {
+height: 10dvh;
+padding: 2dvh;
+background-color: #5090bf;
+}
+.BUH {
+overflow: hidden;
+}
