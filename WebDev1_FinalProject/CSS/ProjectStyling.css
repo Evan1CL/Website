@@ -6,8 +6,6 @@ margin: 0px;
 body {
 background-color: #f4f0ed;
 }
-
-
 .NavBar {
 position: sticky;
 top: 0;
@@ -18,7 +16,6 @@ list-style-type: none;
 height: 10dvh;
 background-color: #5090bf;
 }
-
 .Left {
 float: left;
 }
@@ -32,12 +29,14 @@ text-decoration: none;
 color: white;
 padding: 30px 30px 30px 30px;
 }
-
-
 .CoreSegment {
 margin-left: 10dvw;
 margin-right: 10dvw;
 }
+
+
+
+/* Hero Section For Index -----------------------------------------------------*/
 .PromoSegment {
 overflow: hidden;
 height: 90dvh;
@@ -48,12 +47,19 @@ padding-left: 10%;
 background-image: url("../HTML/HeroSection.jpg");
 color: #FFFFFF;
 }
-.PromoFontBig {
-font-size:
-}
-.PromoFontSmall {
+.JoinNowButton {
 
 }
+.PromoFontBig {
+font-size: 5em;
+}
+.PromoFontSmall {
+font-size: 2em;
+}
+/* Hero Section End -----------------------------------------------------------*/
+
+
+
 .ProductCard{
 width: 30%;
 margin-left: 1.25%;
@@ -86,6 +92,15 @@ height: 10dvh;
 padding: 2dvh;
 background-color: #5090bf;
 }
-.BUH {
+.TempFix {
 overflow: hidden;
+}
+.JoinNowButton {
+background-color: #3D7BA8;
+padding: 0.5dvw 0.75dvw 0.5dvw 0.75dvw;
+border-radius: 12px;
+}
+button b {
+color: white;
+font-size: 1.75em;
 }
