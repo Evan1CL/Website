@@ -16,6 +16,7 @@ list-style-type: none;
 height: 10dvh;
 background-color: #5090bf;
 }
+
 .Left {
 float: left;
 }
@@ -33,6 +34,7 @@ padding: 30px 30px 30px 30px;
 margin-left: 10dvw;
 margin-right: 10dvw;
 }
+
 
 
 
@@ -55,6 +57,10 @@ font-size: 5em;
 }
 .PromoFontSmall {
 font-size: 2em;
+}
+
+.Member {
+height: 50dvh;
 }
 /* Hero Section End -----------------------------------------------------------*/
 
