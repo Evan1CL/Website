@@ -23,6 +23,7 @@ float: left;
 .Right {
 float: right;
 }
+
 ul.NavBar li a {
 display: block;
 text-align: center;
@@ -30,6 +31,7 @@ text-decoration: none;
 color: white;
 padding: 30px 30px 30px 30px;
 }
+
 .CoreSegment {
 margin-left: 10dvw;
 margin-right: 10dvw;
