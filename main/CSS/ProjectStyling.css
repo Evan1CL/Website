@@ -6,6 +6,8 @@ margin: 0px;
 body {
 background-color: #f4f0ed;
 }
+/*-----------------------------------------------------------------------------*/
+/* Exclusive for Navigation Bar on each page */
 .NavBar {
 position: sticky;
 top: 0;
@@ -16,30 +18,19 @@ list-style-type: none;
 height: 10dvh;
 background-color: #5090bf;
 }
-
-.Left {
-float: left;
-}
-.Right {
-float: right;
-}
-
-ul.NavBar li a {
-display: block;
+ul.NavBar li a{
 text-align: center;
 text-decoration: none;
 color: white;
 padding: 30px 30px 30px 30px;
 }
-
-.CoreSegment {
-margin-left: 10dvw;
-margin-right: 10dvw;
+ul.NavBar li a.NavText{
+text-align: center;
+text-decoration: none;
+color: white;
+padding: 30px 30px 30px 30px;
 }
-
-
-
-
+/*-----------------------------------------------------------------------------*/
 /* Hero Section For Index -----------------------------------------------------*/
 .PromoSegment {
 overflow: hidden;
@@ -48,11 +39,13 @@ width: 100%;
 padding-top: 10%;
 padding-left: 10%;
 /* Background image source: */
-background-image: url("../HTML/HeroSection.jpg");
+background-image: url("../images/HeroSection.jpg");
 color: #FFFFFF;
 }
 .JoinNowButton {
-
+background-color: #3D7BA8;
+padding: 0.5dvw 0.75dvw 0.5dvw 0.75dvw;
+border-radius: 12px;
 }
 .PromoFontBig {
 font-size: 5em;
@@ -60,14 +53,12 @@ font-size: 5em;
 .PromoFontSmall {
 font-size: 2em;
 }
-
 .Member {
 height: 50dvh;
 }
 /* Hero Section End -----------------------------------------------------------*/
-
-
-
+/* ----------------------------------------------------------------------------*/
+/* Exclusively used in Index */
 .ProductCard{
 width: 30%;
 margin-left: 1.25%;
@@ -85,6 +76,7 @@ margin-left: 5%;
 margin-right: 5%;
 margin-bottom: 2.5%;
 }
+/*-----------------------------------------------------------------------------*/
 .Clearout {
 clear: both;
 }
@@ -95,20 +87,51 @@ margin-bottom: 2dvh;
 main {
 margin-bottom: 2%;
 }
+.TopOfPageSection {
+text-align: center;
+}
+/* ----------------------------------------------------------------------------*/
+/* Footer exclusive */
 footer {
 height: 10dvh;
 padding: 2dvh;
 background-color: #5090bf;
 }
+.FooterList {
+padding-left: 2%;
+}
+/*-----------------------------------------------------------------------------*/
 .TempFix {
 overflow: hidden;
-}
-.JoinNowButton {
-background-color: #3D7BA8;
-padding: 0.5dvw 0.75dvw 0.5dvw 0.75dvw;
-border-radius: 12px;
 }
 button b {
 color: white;
 font-size: 1.75em;
+}
+li ul {
+padding-left: 2%;
+}
+.CoreSegment {
+margin-left: 10dvw;
+margin-right: 10dvw;
+}
+.Left {
+float: left;
+}
+.Right {
+float: right;
+}
+form{
+width: 50%;
+margin-left: 25%;
+background-color: #e3ddd5;
+padding: 0.5%;
+}
+fieldset{
+padding: 1%;
+}
+.TempFix2 {
+/* Relative moves element from where it currently is on the page */
+position:relative;
+top:-10px;
 }
