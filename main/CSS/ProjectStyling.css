@@ -90,17 +90,11 @@ margin-bottom: 2%;
 .TopOfPageSection {
 text-align: center;
 }
-/* ----------------------------------------------------------------------------*/
-/* Footer exclusive */
 footer {
 height: 10dvh;
 padding: 2dvh;
 background-color: #5090bf;
 }
-.FooterList {
-padding-left: 2%;
-}
-/*-----------------------------------------------------------------------------*/
 .TempFix {
 overflow: hidden;
 }
@@ -139,4 +133,10 @@ top:-10px;
 margin-top: 3dvh;
 margin-bottom: 2dvh;
 text-align: center;
+}
+.SiteMapList {
+width: 30%;
+margin-left: 1.25%;
+margin-right: 1.25%;
+margin-top: 1.25%;
 }
